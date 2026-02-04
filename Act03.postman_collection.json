@@ -1,0 +1,248 @@
+{
+  "info": {
+    "_postman_id": "2f356c38-42d8-46f7-bd65-1ac37578833d",
+    "name": "Act03",
+    "description": "### Welcome to Postman! This is your first collection. \n\nCollections are your starting point for building and testing APIs. You can use this one to:\n\n• Group related requests\n• Test your API in real-world scenarios\n• Document and share your requests\n\nUpdate the name and overview whenever you’re ready to make it yours.\n\n[Learn more about Postman Collections.](https://learning.postman.com/docs/collections/collections-overview/)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51863899",
+    "_collection_link": "https://go.postman.co/collection/51863899-2f356c38-42d8-46f7-bd65-1ac37578833d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Animales",
+      "item": [
+        {
+          "name": "Ver todos los animales",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animales",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animales"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Añadir animal",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\": \"Sol\",\r\n    \"tipo\": \"gato\",\r\n    \"peso\": 8.5,\r\n    \"enfermedad\": \"Revisión anual\",\r\n    \"comentarios\": \"Muy tranquila en la consulta\",\r\n    \"dueno_id\": 2\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animales",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animales"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Ver animal por su id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animales/5",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animales",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Modificar animal ya existente",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": 5,\r\n    \"nombre\": \"Rex\",\r\n    \"tipo\": \"perro\",\r\n    \"peso\": 32,\r\n    \"enfermedad\": \"Displasia de cadera\",\r\n    \"comentarios\": \"Empieza a subir escalones, pero sigue sinedo necesario guardar reposo\",\r\n    \"dueno_id\": 4,\r\n    \"created_at\": \"2026-02-03T19:16:08.000000Z\",\r\n    \"updated_at\": \"2026-02-03T19:16:08.000000Z\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/duenos/5",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "duenos",
+                "5"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar animal",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/animales/6",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "animales",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Dueños",
+      "item": [
+        {
+          "name": "Ver dueños y sus animales",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/duenos",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "duenos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Añadir dueño",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\": \"Ricardo\",\r\n    \"apellido\": \"Gómez\"\r\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/duenos",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "duenos"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Eliminar dueño",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"nombre\": \"Ricardo\",\r\n    \"apellido\": \"Gómez\"\r\n}"
+            },
+            "url": {
+              "raw": "http://127.0.0.1:8000/api/duenos/6",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8000",
+              "path": [
+                "api",
+                "duenos",
+                "6"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
